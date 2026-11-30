@@ -31,4 +31,4 @@ A structural **Java & MySQL** enterprise project to handle tournament registrati
 * Designed custom ER Diagrams for clean data normalization.
 * Programmed transaction-safe backend workflows.
 
-📬 **Let's Connect:** [https://www.linkedin.com/in/amarjeet-sahu-29024a41a/] | [connectwithamar05@gmail.com]
+📬 **Let's Connect:** [https://www.linkedin.com/in/amarjeet-s-29024a41a/] | [connectwithamar05@gmail.com]
