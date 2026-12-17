@@ -4,16 +4,15 @@ I am a passionate **Computer Science Student** focused on backend engineering, d
 
 ### 🚀 What I'm working on right now
 
-* 🛠️ Building a **Forgotten-Kingdom** a console based text RPG built in Java, featuring player stats, enemy encounters, and turn-based combat.
-* 🧠 Solving **Striver's DSA A-to-Z Roadmap** daily (currently mastering Binary Search pattern).
+* 🛠️ Currently Building **Secure Wallet API** a Spring Boot + PostgreSQL Backend featuring double-entry bookkeeping, idempotent transactions, and pessimistic locking.
+* 🧠 Solving **Striver's DSA A-to-Z Roadmap** daily (currently mastering Linked Lists).
 * 🌐 Learning the **JAVA & Springboot** to build enterprise, scalable web ecosystems.
-* 📂 Building a **File Integrity Monitor** in Python using sha256 hashing to detect changes in the files using recursive folder scanning.
 
 ### 🛠️ Tech Stack & Skills
 
-* **Languages:** Python, Java, C++, mySQL
+* **Languages:** Python, Java, Spring boot, C++, mySQL, PostgreSQL
 * **Security & Databases:** Cryptographic Hashing (Salt/Hash), MySQL, Relational Database Design (ERDs)
-* **Tools:** Git, GitHub, VS Code
+* **Tools:** Git, GitHub, VS Code, IntelliJ Idea
 
 ### 📂 Highlighted Projects
 
@@ -24,11 +23,13 @@ A standalone security application built completely from scratch using **Python**
 * Implemented secure salting and cryptographic hashing to prevent credential theft.
 * Handled all user authentication logic independently.
 
-### 🏆 [Sports Management System](https://github.com/sahu05amarjeet-gif/Sports-Management-System)
+### 🔏️ [Secure Wallet API](https://github.com/sahu05amarjeet-gif/Secure-wallet-api)
 
-A structural **Java & MySQL** enterprise project to handle tournament registrations. 
-
-* Designed custom ER Diagrams for clean data normalization.
-* Programmed transaction-safe backend workflows.
+Currently developing a Secure Digital Wallet API using Java, Spring Boot, and PostgreSQL, focused on reliable financial transactions and data consistency.
+Designing relational database schemas and ER diagrams with proper normalization.
+Building RESTful APIs for wallet management and financial transactions.
+Implementing double-entry bookkeeping to maintain accurate debit and credit records.
+Working on idempotency to prevent duplicate transaction processing.
+Exploring pessimistic locking to handle concurrent transactions and prevent balance inconsistencies.
 
 📬 **Let's Connect:** [https://www.linkedin.com/in/amarjeet-s-29024a41a/] | [connectwithamar05@gmail.com]
